@@ -14,4 +14,12 @@ class Workout:
 
     def as_dict(self):
         """Returns all attributes of the Workout class as a dictionary."""
-        return dict(self.__dict__)
+        """TODO: Implement this function"""
+        return {
+            '_id': self._id,
+            'creator_id': self.creator_id,
+            'name': self.name,
+            'difficulty': self.difficulty,
+            'about': self.about,
+            'exp': self.exp
+        }
